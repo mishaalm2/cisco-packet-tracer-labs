@@ -2,7 +2,7 @@
 
 Networks I built and configured in Cisco Packet Tracer 9.
 
-Open [`dhcp-arp-and-vlan-labs.pkt`](dhcp-arp-and-vlan-labs.pkt) in Packet Tracer. It holds four small networks side by side.
+Open [`dhcp-arp-and-vlan-labs.pkt`](dhcp-arp-and-vlan-labs.pkt) in Packet Tracer. It holds four small networks side by side. The bank project has [its own file](bank-network/al-noor-bank.pkt).
 
 ## Inter-VLAN routing (router-on-a-stick)
 
@@ -30,9 +30,9 @@ One server hands out addresses to three PCs and three laptops through a switch. 
 | Four PCs on a switch | 4 PCs | 172.16.0.1 to 172.16.0.4, mask 255.255.0.0 |
 | Mixed devices on a switch | 2 PCs, 1 laptop, 1 server | 10.0.0.1 to 10.0.0.4, mask 255.0.0.0 |
 
-## Bank network
+## Al Noor Bank network
 
-A three-building bank network with VLANs, OSPF, DHCP relay and a guest Wi-Fi that can't reach internal systems. Group project of five students. See [bank-network](bank-network/README.md).
+A three-building bank network with VLANs, OSPF, DHCP relay and a guest Wi-Fi that can't reach internal systems. Group project of five students. Open [`al-noor-bank.pkt`](bank-network/al-noor-bank.pkt) or read the [design, configurations and tests](bank-network/README.md).
 
 ## Notes from the first labs
 

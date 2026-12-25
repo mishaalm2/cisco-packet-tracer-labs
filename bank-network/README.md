@@ -1,6 +1,8 @@
-# Bank network
+# Al Noor Bank network
 
-Design for a bank with three buildings, built in Cisco Packet Tracer. This was a group project of five students. The Packet Tracer file isn't here, so this page describes the design.
+Network for a bank with three buildings, built in Cisco Packet Tracer 9. This was a group project of five students.
+
+Open [`al-noor-bank.pkt`](al-noor-bank.pkt) in Packet Tracer to run it. It has 3 routers, 4 switches, 3 servers and 3 wireless access points, plus the PCs, printers and a customer phone. A label like `Loan-PC (x6)` means one PC stands for six.
 
 ```mermaid
 graph TD
@@ -27,12 +29,27 @@ graph TD
 
 The gateway is the `.1` address in every network.
 
+## DHCP pools
+
+All pools are on the DHCP server at 10.3.70.10. Each one holds 50 addresses, `.10` to `.59`.
+
+| Building | Pools |
+|---|---|
+| A | Admin-A, Tellers-A, CustWiFi-A |
+| B | CustSvc-B, IT-B, CustWiFi-B |
+| C | Admin-C, IT-C, StaffWiFi-C |
+
 ## How it works
 
 - **Routing between VLANs:** each building's router has one subinterface per VLAN (router-on-a-stick).
 - **Routing between buildings:** OSPF, process 1, area 0. R-A also has a static route to the server network as a backup path.
 - **Addresses:** one DHCP server (10.3.70.10) serves all three buildings. The routers pass requests to it with `ip helper-address`.
 - **Guest Wi-Fi:** the `CUST-WIFI` access list allows DHCP and blocks everything internal.
+
+## Configurations
+
+- **Routers:** [R-A](configs/R-A.txt), [R-B](configs/R-B.txt), [R-C](configs/R-C.txt)
+- **Switches:** [SW-A](configs/SW-A.txt), [SW-B](configs/SW-B.txt), [SW-C-Dept](configs/SW-C-Dept.txt), [SW-C-Server](configs/SW-C-Server.txt)
 
 ## Tests
 
