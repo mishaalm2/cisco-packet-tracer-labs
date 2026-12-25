@@ -1,6 +1,6 @@
 # Al Noor Bank network
 
-Network for a bank with three buildings, built in Cisco Packet Tracer 9. This was a group project of five students.
+Network for a bank with three buildings, built in Cisco Packet Tracer 9. This was a group project of five students, dated 28 November 2026.
 
 Open [`al-noor-bank.pkt`](al-noor-bank.pkt) in Packet Tracer to run it. It has 3 routers, 4 switches, 3 servers and 3 wireless access points, plus the PCs, printers and a customer phone. A label like `Loan-PC (x6)` means one PC stands for six.
 
